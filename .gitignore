@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment & Credentials
+.env
+.venv
+
+# Data & Models (These are too large for Git)
+data/processed/
+data/raw/
+model_output/
+results/
+
+# Docker
+.dockerignore
